@@ -3,10 +3,10 @@
 Based on task and Python interface as roughly described here:
 https://bloom-filter-assignment.netlify.app/
 
-## How to run (release, quiet/with no build info)
+## How to run
 
 - Install a recent enough (stable) version of Rust (e.g. `rustup update`)
-- Run with `cargo r -r -q`
+- Run with `cargo r -r -q` (release, quiet/with no build info)
 
 ## What I'm using
 
